@@ -1,4 +1,4 @@
-In order to finish and release the first version of the sub-project, we need to:
+In order to finish and release the first version of this sub-project, we need to:
 * Test the STransaction API properly
 * Integrate the front-end application with the barcode reader as well
 * Clean the code by replacing any KmBundle by FastAdminBundle
