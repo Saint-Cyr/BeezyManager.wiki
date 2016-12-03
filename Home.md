@@ -1,3 +1,4 @@
+# Make management ever better
 This project (BeezyManager) suppose to be split in 3 main sub-project as:
 1. The Starter
 2. The Pro
