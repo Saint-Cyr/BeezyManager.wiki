@@ -9,3 +9,4 @@ In order to finish and release the first version of this sub-project, we need to
 * Update the ajax call to accecpt an IP@ instead of only localhost for the POS
 * Fork the printer driver
 * Fork the tutorial for the set-up of the printer driver in the documentation of the project in PDF file
+* Check the relationship between Sale and Porduct with the project specification or update it to the normal one (1-1)
