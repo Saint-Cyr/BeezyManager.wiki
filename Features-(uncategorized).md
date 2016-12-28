@@ -1,0 +1,1 @@
+* Every login is recorded with geolocalization detailts
