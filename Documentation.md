@@ -20,6 +20,7 @@
 * _____________________________________________by some string from the name?
 * ______________________________________________by it category?
 * ______________________________________________by it price.
+* How can l change the language in which the system operate?
 
 
 
