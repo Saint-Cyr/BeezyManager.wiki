@@ -16,41 +16,15 @@
 * Does anyone have someone available  to change my profile information?
 * Does someone among the employeesbe able to change my password
 * How czn  l change the in which the system operate?
-* How can l search a product by it name?
+* How can l search for aproduct by it name?
 * _____________________________________________by some string from the name?
 * ______________________________________________by it category?
 * ______________________________________________by it price.
 * How can l change the language in which the system operate?
 
+                             Concept_
 
-
-                                           
-
-     
-
-
-
-
-
-                                                                               
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
+  Pos1 :   Interface to by bancode scanner using product branch .
+  Pos2 :-1: 
 ## Good practice
 * After printing the barcode, it is better to organise in a clear book like a book and order it by their alphabetical name ( product name )
