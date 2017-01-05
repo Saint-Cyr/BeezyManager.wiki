@@ -18,6 +18,7 @@
 * How  can l search for a product  by it name?
 * ------------------------------------------by some string from the name?
 * ------------------------------------------by it categorr?
+* __________________________________________by it price?
                                            
 
      
