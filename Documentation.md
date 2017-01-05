@@ -17,7 +17,16 @@
 * Does someone among the employeesbe able to change my password?
 * How  can l search for a product  by it name?
 * ------------------------------------------by some string from the name?
--    *  --------------------------------------------by it category?                                                                               
+* ------------------------------------------by it categorr?
+                                           
+
+     
+
+
+
+
+
+                                                                               
 
 
 
