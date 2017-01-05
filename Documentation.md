@@ -1,4 +1,4 @@
-## ADMINISTRATOR GUID
+* ## ADMINISTRATOR GUID
 
 * What is the difference between stock and product ?
 
@@ -15,10 +15,10 @@
 * l want to change  my password.
 * Does anyone have someone available  to change my profile information?
 * Does someone among the employeesbe able to change my password?
-* How  can l search for a product  by it name?
-* ------------------------------------------by some string from the name?
-* ------------------------------------------by it categorr?
+* How  can l search for a product by it name?
+*-----------------------------------------by it categorr?
 * __________________________________________by it price?
+* 
                                            
 
      
