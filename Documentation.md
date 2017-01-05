@@ -15,6 +15,7 @@
 * l want to change  my password.
 * Does anyone have someone available  to change my profile information?
 * Does someone among the employeesbe able to change my password
+* How czn  l change the in which the system operate?
 * How can l search a product by it name?
 * _____________________________________________by some string from the name?
 * ______________________________________________by it category?
