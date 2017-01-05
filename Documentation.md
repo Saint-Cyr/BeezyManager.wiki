@@ -13,7 +13,8 @@
 * Aproduct stock is negative.
 * l want to change my profile informtion .
 * l want to change  my password.
-* Does anyone have someone available  to change my profile?
+* Does anyone have someone available  to change my profile information?
+
 
 
 
