@@ -24,7 +24,21 @@
 
                              Concept_
 
-  Pos1 :   Interface to by bancode scanner using product branch .
-  Pos2 :-1: 
-## Good practice
+  Pos1 :   Interface to  sale by bancode scanner using product branch .
+  Pos2 :   Interface to sale  by mouth using product name and image
+  Pos3 :   Interface to sale by keyboard/Mouth using product name.
+  Sale :   A selected product with a quality value  ready to be apart of a sale transaction
+     
+ 
+
+
+
+
+
+
+
+
+
+ 
+#      # Good practice
 * After printing the barcode, it is better to organise in a clear book like a book and order it by their alphabetical name ( product name )
