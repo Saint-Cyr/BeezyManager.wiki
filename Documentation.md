@@ -1,4 +1,4 @@
-* ## ADMINISTRATOR GUID
+* * ## ADMINISTRATOR GUID
 
 * What is the difference between stock and product ?
 
@@ -18,6 +18,8 @@
 * How can l search a product by it name?
 * _____________________________________________by some string from the name?
 * ______________________________________________by it category?
+* ______________________________________________by it price.
+
 
 
                                            
