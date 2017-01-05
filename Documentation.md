@@ -27,9 +27,10 @@
   Pos1 :   Interface to  sale by bancode scanner using product branch .
   Pos2 :   Interface to sale  by mouth using product name and image
   Pos3 :   Interface to sale by keyboard/Mouth using product name.
-  Sale :   A selected product with a quality value  ready to be apart of a sale transaction
-     
- 
+  Sale :   A selected product with a quality value  ready to be apart of a sale transaction(stransaction)
+  Stransaction:A set of sale(s)   
+
+  Employee account:A system,s recognised profile  with a particular privillage
 
 
 
