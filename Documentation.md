@@ -12,7 +12,7 @@
 * i want to see a product by the name but il don,t find it .
 * Aproduct stock is negative.
 * l want to change my profile informtion .
-* l want to my password.
+* l want to change  my password.
 
 
 
