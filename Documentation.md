@@ -14,7 +14,7 @@
 * l want to change my profile informtion .
 * l want to change  my password.
 * Does anyone have someone available  to change my profile information?
-* Does someone among the employeesbe able to change my password?
+* Does someone among the employeesbe able to change my password
 * How  can l search for a product by it name?
 * 
                                            
